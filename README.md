@@ -39,3 +39,33 @@ Things you won't learn:
 - WebGL (3D stuff)
 - Web Assembly (WASM)
 - Web app frameworks (React, etc.)
+
+## Frequently asked questions (FAQ)
+
+### Who is this series for?
+
+Anyone ages 13 and up who doesn't take themselves too seriously.
+
+### What do I need to get started?
+
+A computer, an internet connection, and permission to install software.
+
+### Will I learn to make 3D games?
+
+No. The series doesn't cover WebGL.
+
+### Will I learn a web app framework like React?
+
+No. Web app frameworks aren't covered.
+
+### Why not PixiJS?
+
+PixiJS doesn't come with physics or audio support. It's more of a rendering engine than a full game application framework. We'll start with Phaser, but you can learn PixiJS on your own later.
+
+### Why VS Code instead of Phaser Editor?
+
+Our goal is to learn the fundamentals of web application development, not only how to make games. VS Code is a general-purpose code editor, so the skills you practice in it carry over to other web projects. Writing the code yourself also helps you understand how your game works, while a visual game editor can handle some of those details for you.
+
+### Will we use AI?
+
+Yes. After building the projects, you'll repeat everything using AI to speed up development and understand how AI works.
