@@ -66,6 +66,14 @@ PixiJS doesn't come with physics or audio support. It's more of a rendering engi
 
 Our goal is to learn the fundamentals of web application development, not only how to make games. VS Code is a general-purpose code editor, so the skills you practice in it carry over to other web projects. Writing the code yourself also helps you understand how your game works, while a visual game editor can handle some of those details for you.
 
+### Where can I learn more about JavaScript?
+
+These resources are good places to start. You can read both books online for free.
+
+- [Eloquent JavaScript](https://eloquentjavascript.net/) by Marijn Haverbeke
+- [The Modern JavaScript Tutorial](https://javascript.info/) (JavaScript.info), an open-source book improved by community contributors
+- [CodeCombat](https://codecombat.com/), where you practice coding by playing a game
+
 ### Will we use AI?
 
 Yes. After building the projects, you'll repeat everything using AI to speed up development and understand how AI works.
