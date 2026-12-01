@@ -1,8 +1,8 @@
 # Learn HTML5 game development in PhaserJS
 
-This video series helps you learn the fundamentals of all web applications development in a fun way by learning to make HTML (Web) games with PhaserJS.
+This video series helps you learn the fundamentals of all web applications development in a fun way by learning to make HTML5 (Web) games with PhaserJS.
 
-**Goal:** Build fun things and to learn web applications development  
+**Goal:** Build fun things and learn web applications development  
 **Who it's for:** Anyone ages 13 and up who doesn't take themselves too seriously  
 **What you'll need:** A computer, an internet connection and permission to install software
 
@@ -50,11 +50,11 @@ Anyone ages 13 and up who doesn't take themselves too seriously.
 
 A computer, an internet connection, and permission to install software.
 
-### Will I learn to make 3D games?
+### Will I learn to make 3d games?
 
 No. The series doesn't cover WebGL.
 
-### Will I learn a web app framework like React?
+### Will I learn a web app framework like react?
 
 No. Web app frameworks aren't covered.
 
@@ -62,7 +62,7 @@ No. Web app frameworks aren't covered.
 
 PixiJS doesn't come with physics or audio support. It's more of a rendering engine than a full game application framework. We'll start with Phaser, but you can learn PixiJS on your own later.
 
-### Why VS Code instead of Phaser Editor?
+### Why VS code instead of phaser editor?
 
 Our goal is to learn the fundamentals of web application development, not only how to make games. VS Code is a general-purpose code editor, so the skills you practice in it carry over to other web projects. Writing the code yourself also helps you understand how your game works, while a visual game editor can handle some of those details for you.
 
