@@ -8,7 +8,7 @@ This video series helps you learn the fundamentals of all web applications devel
 
 Things you'll do:
 
-1. Install VSCode with Liveserver
+1. Install VS Code with Live Server
 1. Create a GitHub account and understand why
 1. Download and configure PhaserJS game engine
 1. Customize (mod) a Flappy Bird HTML5 game
@@ -23,7 +23,7 @@ Things you'll do:
 
 Things you'll learn:
 
-- Install and setup VSCode with LiveServer
+- Install and setup VS Code with Live Server
 - Describe how the Web works (TCP/IP, DNS, HTTP, Websockets)
 - Explain what the Web is made of (JavaScript/HTML5/CSS)
 - Use event-driven architecture (EDA) when designing things
@@ -62,7 +62,7 @@ No. Web app frameworks aren't covered.
 
 PixiJS doesn't come with physics or audio support. It's more of a rendering engine than a full game application framework. We'll start with Phaser, but you can learn PixiJS on your own later.
 
-### Why VS code instead of phaser editor?
+### Why VS Code instead of Phaser Editor?
 
 Our goal is to learn the fundamentals of web application development, not only how to make games. VS Code is a general-purpose code editor, so the skills you practice in it carry over to other web projects. Writing the code yourself also helps you understand how your game works, while a visual game editor can handle some of those details for you.
 
